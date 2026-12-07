@@ -1,7 +1,8 @@
 # GRR Rapid Response — Containerized Deployment & DFIR Lab
 
-**Type:** Academic project, team of 3 (OFPPT)
-**Scope:** SIEM/DFIR module — deploy GRR Rapid Response in a virtualized lab and run remote forensic investigations against a registered endpoint.
+**Type:** Academic project, OFPPT SIEM/DFIR module — team of 3, which I led as team lead
+**Scope:** deploy GRR Rapid Response in a virtualized lab and run remote forensic investigations against a registered endpoint.
+**My role:** I personally built and ran the deployment and the investigations below — the infrastructure, the Docker Compose stack, the client enrollment, and all six Flows. As team lead, I also directed how the findings were presented by the rest of the team.
 
 GRR (Google Rapid Response) is a remote-forensics / DFIR platform: an analyst selects a registered endpoint, launches a targeted "Flow," and reviews what comes back. It is **not** a SIEM — it doesn't do continuous multi-host log ingestion or correlation, and the lab explicitly scoped that out rather than conflating the two.
 
@@ -25,10 +26,10 @@ GRR (Google Rapid Response) is a remote-forensics / DFIR platform: an analyst se
 
 ## Installation
 
-1. Provision the Ubuntu Server 22.04 VM, SSH access.
-2. Install Docker Engine, Docker Compose plugin, Git.
-3. Pull the GRR project repo onto the VM.
-4. Bring up the stack via a single `compose.yaml`:
+1. Provisioned the Ubuntu Server 22.04 VM, SSH access.
+2. Installed Docker Engine, Docker Compose plugin, Git.
+3. Pulled the GRR project repo onto the VM.
+4. Brought up the stack via a single `compose.yaml`:
    ```bash
    docker compose up -d
    docker compose ps   # verify container health
@@ -42,7 +43,7 @@ GRR (Google Rapid Response) is a remote-forensics / DFIR platform: an analyst se
 
 ## Investigations performed
 
-Six manual Flows run and completed against the enrolled client:
+Six manual Flows I ran and completed against the enrolled client:
 
 | Flow | Result |
 |---|---|
